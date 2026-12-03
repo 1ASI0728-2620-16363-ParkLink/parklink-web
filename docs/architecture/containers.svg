@@ -31,7 +31,7 @@
 <polygon fill="#ffffff" stroke="#444444" points="1028.7,-346.1 701.85,-346.1 701.85,-187.9 1028.7,-187.9 1028.7,-346.1"/>
 <text xml:space="preserve" text-anchor="start" x="730.65" y="-293.2" font-family="Arial" font-size="34.00" fill="#444444">Owner dashboard</text>
 <text xml:space="preserve" text-anchor="start" x="789.15" y="-273.45" font-family="Arial" font-size="19.00" fill="#444444">[Container: React]</text>
-<text xml:space="preserve" text-anchor="start" x="750.15" y="-235.7" font-family="Arial" font-size="24.00" fill="#444444">Read&#45;only monitoring</text>
+<text xml:space="preserve" text-anchor="start" x="750.15" y="-235.7" font-family="Arial" font-size="24.00" fill="#444444">Parking management</text>
 <text xml:space="preserve" text-anchor="start" x="815.4" y="-211.7" font-family="Arial" font-size="24.00" fill="#444444">interface.</text>
 </g>
 <!-- 2&#45;&gt;9 -->

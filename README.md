@@ -1,11 +1,11 @@
 # ParkLink Web
 
-La aplicación web actual de ParkLink es un panel de solo lectura para que los propietarios consulten su actividad.
+El panel web de ParkLink permite a los propietarios publicar estacionamientos y consultar sus reservas e ingresos.
 
 ## Responsabilidades
 
-- Consulta información para propietarios a través de la pasarela.
-- Actualmente no reemplaza los flujos de publicación ni de reserva de la aplicación móvil.
+- Publica estacionamientos y muestra su estado de revisión a través de la pasarela.
+- Consulta reservas e ingresos de la cuenta de propietario. El conductor reserva desde la aplicación móvil.
 
 ## Tecnologías
 
